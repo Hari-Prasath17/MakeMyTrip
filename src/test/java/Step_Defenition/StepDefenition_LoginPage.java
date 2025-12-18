@@ -30,6 +30,7 @@ public class StepDefenition_LoginPage extends Base_Class {
         openPage("https://opensource-demo.orangehrmlive.com/");
         System.out.println("Orange web application has been launched");
         setWaits(7);
+
     }
     @When("User enters correct username {string}")
     public void user_enters_correct_username(String name) {
